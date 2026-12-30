@@ -8,3 +8,4 @@
 - 2026-12-30 sports (7am): LeBron fastest triple-double at 42, Cooper Flagg 39-point triple-double, Wembanyama return and Spurs 6 straight
 - 2026-12-30 gaming (11am): ER doctors letter on GTA 6 hospital violence, VRChat Steam record, 6 games leaving PS Plus Jan 19
 - 2026-12-30 music (12pm): Baekhyun, Chen and Xiumin leaving EXO, Mariah Carey 26th week at No. 1, Wham! third UK Christmas No. 1
+- 2026-12-30 anime (3pm): Black Clover final season, Sekiro No Defeat Jan 6, Jujutsu Kaisen S4 October 2027
