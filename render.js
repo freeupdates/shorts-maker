@@ -9,7 +9,7 @@ for(const f of process.argv.slice(2)){
   const from=Math.floor(total*w/W),to=Math.floor(total*(w+1)/W),part=`${B}.part${w}.mp4`;parts[w]=part;
   const c=await b.newContext({viewport:{width:1080,height:1920}}),p=await c.newPage();
   await p.goto('file://'+path.join(__dirname,'template.html'));await p.evaluate(()=>document.fonts.ready);await p.evaluate(([d,L])=>setup(d,L),[d,L]);
-  const ff=run(['-f','image2pipe','-framerate',FPS,'-c:v','mjpeg','-i','-','-c:v','libx264','-threads','1','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',part],true);
+  const ff=run(['-f','image2pipe','-framerate',FPS,'-c:v','mjpeg','-i','-','-c:v','libx264','-threads','1','-preset','fast','-crf','25','-pix_fmt','yuv420p',part],true);
   for(let i=from;i<to;i++){await p.evaluate(t=>seek(t),i/FPS);const buf=await p.screenshot({type:'jpeg',quality:93});if(!ff.stdin.write(buf))await new Promise(r=>ff.stdin.once('drain',r))}
   ff.stdin.end();await ff.done;await c.close()}));
  fs.writeFileSync(B+'.txt',parts.map(p=>`file '${p}'`).join('\n'));
