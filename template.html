@@ -27,7 +27,7 @@ window.setup=async(d,L)=>{await loadPic();D=d;let at=0;const r=document.document
  tag.textContent=d.category;date.textContent=d.date;
  const add=html=>{const s=at,len=L[scenes.length];at+=len;const e=document.createElement('div');e.className='scene';e.innerHTML=html;document.getElementById('scenes').appendChild(e);scenes.push({e,s,len,parts:[...e.querySelectorAll('.a')]})};
  add(`<div class="hook a">${d.hook}</div><div class="sub a">${d.sub}</div>`);
- d.items.forEach((it,i)=>{add(`<div class="num a">${i+1}</div><div class="h a">${it.h}</div><div class="d a">${it.d}</div>`);bar.innerHTML+='<div class="seg"><i></i></div>'});
+ d.items.forEach((it,i)=>{add(`<div class="num a">${i+1}</div><div class="h a">${it.h}</div><div class="d a">${it.d.replace(/\d+-\d+/g,m=>`<span style="white-space:nowrap">${m}</span>`)}</div>`);bar.innerHTML+='<div class="seg"><i></i></div>'});
  add(`<div class="cta a">${d.cta}</div><div class="sub a">${d.ctaSub||'Tell me in the comments'}</div>`);
  add(`<div class="hook a" style="width:920px;text-align:center">${d.platform=='youtube'?'Subscribe':'Follow'} for <em>more</em></div>`);
  return at};
