@@ -6,7 +6,7 @@ k=Kokoro(R+'/voice/kokoro.onnx',R+'/voice/voices.bin')
 clean=lambda s:re.sub('<[^>]+>','',s)
 for f in sys.argv[1:]:
     d=json.load(open(f));n=os.path.basename(f)[:-5]
-    lines=[d.get('say') or clean(d['hook'])]+[i.get('say') or clean(i['h'])+'. '+clean(i['d']) for i in d['items']]+[d.get('ctaSay') or clean(d['cta']),'Follow for more!']
+    lines=[d.get('say') or clean(d['hook'])]+[i.get('say') or clean(i['h'])+'. '+clean(i['d']) for i in d['items']]+[d.get('ctaSay') or clean(d['cta']),'Subscribe for more!' if d.get('platform')=='youtube' else 'Follow for more!']
     out=[];lens=[]
     for j,l in enumerate(lines):
         a,r=k.create(l,voice=d.get('voice','am_michael'),speed=1.12,lang='en-us')

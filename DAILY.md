@@ -22,3 +22,12 @@ Each run makes and posts ONE video: the one for the next slot.
 8. **Log it:** add a line to `posted.md` and push. If the post call errors or times out, check the action history before trying again, so nothing is posted twice. Retry at most once.
 
 If there aren't three solid stories, make the video with two. If there are none, skip the slot and say so. Never use team logos, footage, artwork or music that belongs to someone else.
+
+## YouTube (sports only)
+
+The 7:00 am sports video also goes to the owner's YouTube channel, The Weeb In Space, every day from 2026-12-31. Do the TikTok post first; a YouTube problem must never delay it.
+
+- Make it with `./make.sh content/<file>.json youtube`, which writes `out/<file>-yt.mp4` with the "Subscribe for more" ending. Check it, then push it with the TikTok version.
+- Post once: connector `youtube`, action `upload_video`, public, not made for kids, category 17, a title under 100 characters, the caption and hashtags as the description.
+- The Windsor trial allows one YouTube upload a day, reset at 3 am Eastern. If it is refused, don't retry; report it.
+- Log it in `posted.md` as `youtube sports`.
