@@ -1,0 +1,28 @@
+{
+ "category": "Anime",
+ "date": "Dec 30",
+ "color": "#5CE1FF",
+ "color2": "#FF4FD8",
+ "hook": "January anime is <em>stacked</em>",
+ "sub": "3 returns to mark on your calendar",
+ "items": [
+  {
+   "h": "Mashle <em>Season 3</em>",
+   "d": "Magic and muscles return on January 9.",
+   "say": "Mashle season three. Magic and muscles return on January ninth."
+  },
+  {
+   "h": "Shangri-La Frontier <em>Season 3</em>",
+   "d": "Sunraku logs back in on January 10.",
+   "say": "Shangri-La Frontier season three. Sunraku logs back in on January tenth."
+  },
+  {
+   "h": "Sakamoto Days <em>Season 2</em>",
+   "d": "The legendary hitman is due back on Netflix on January 18.",
+   "say": "And Sakamoto Days season two. The legendary hitman is due back on Netflix on January eighteenth."
+  }
+ ],
+ "cta": "What are you <em>watching</em> first?",
+ "ctaSub": "Follow for daily anime news",
+ "say": "January anime is stacked. Here are three big returns."
+}

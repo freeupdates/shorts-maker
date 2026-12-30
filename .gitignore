@@ -1,0 +1,4 @@
+voice/
+build/
+__pycache__/
+node_modules/
