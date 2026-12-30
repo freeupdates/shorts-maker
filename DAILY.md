@@ -1,6 +1,6 @@
 # Daily TikTok routine
 
-Four videos a day, always in this order. All times are the owner's local time.
+Four videos a day, always in this order. All times are US Eastern (America/New_York).
 
 | Post at | Category |
 |---|---|
@@ -14,7 +14,8 @@ Each run makes and posts ONE video: the one for the next slot.
 1. **Avoid repeats.** Pull `main`. Read `posted.md` and the last week of `content/` for this category. If this slot is already in `posted.md` for today, stop.
 2. **Find news.** Search for stories from the last 24 to 72 hours. Pick three, strongest first. Don't reuse a story unless something new happened.
 3. **Check every fact.** Each name, number, date and claim needs two independent sources, or one official source. Drop anything that conflicts or can't be confirmed. Leave out rumours, gossip about private people, and graphic or tragic stories. Word it so it is still true at posting time.
-4. **Write** `content/YYYY-MM-DD-<category>.json`, copying the shape and colours of the newest file in that category. `say` fields are the narration: spell out numbers and hard names. Limits: hook about 40 characters, headline 35, detail 95. Total length 25 to 35 seconds.
+4. **Write** `content/YYYY-MM-DD-<category>.json`, copying the shape and colours of the newest file in that category. `say` fields are the narration: spell out numbers and hard names. Limits: hook about 40 characters, headline 35, detail 95. Total length 25 to 38 seconds.
+   Every video ends with the "Follow for more" animation. `follow.js` and `voice.py` add it by themselves, so don't write a follow line in the script, and never remove it.
 5. **Make it:** `./make.sh content/<file>.json`. Open the check image. Make sure text fits and nothing overlaps.
 6. **Upload:** commit the script and video to `main` and push. Confirm the raw GitHub link returns 200 with the full file size.
 7. **Post** at the slot time, not before, to the TikTok account only, with `is_ai_generated` true, a one-line caption with a question, and about 5 hashtags.

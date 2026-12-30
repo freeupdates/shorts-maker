@@ -19,19 +19,20 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#07070c;color:#f
 <canvas id="cv" width="1080" height="1920" style="position:absolute;inset:0"></canvas>
 <div class="top"><div class="bar" id="bar"></div><span class="tag" id="tag"></span><span class="date" id="date"></span></div>
 <div id="scenes"></div>
-<script src="bg.js"></script>
+<script src="bg.js"></script><script src="follow.js"></script>
 <script>
 let D,scenes=[];
 const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4);
-window.setup=(d,L)=>{D=d;let at=0;const r=document.documentElement.style;r.setProperty('--a',d.color);r.setProperty('--b',d.color2);r.setProperty('--a2',d.color+'33');
+window.setup=async(d,L)=>{await loadPic();D=d;let at=0;const r=document.documentElement.style;r.setProperty('--a',d.color);r.setProperty('--b',d.color2);r.setProperty('--a2',d.color+'33');
  tag.textContent=d.category;date.textContent=d.date;
  const add=html=>{const s=at,len=L[scenes.length];at+=len;const e=document.createElement('div');e.className='scene';e.innerHTML=html;document.getElementById('scenes').appendChild(e);scenes.push({e,s,len,parts:[...e.querySelectorAll('.a')]})};
  add(`<div class="hook a">${d.hook}</div><div class="sub a">${d.sub}</div>`);
  d.items.forEach((it,i)=>{add(`<div class="num a">${i+1}</div><div class="h a">${it.h}</div><div class="d a">${it.d}</div>`);bar.innerHTML+='<div class="seg"><i></i></div>'});
- add(`<div class="cta a">${d.cta}</div><div class="sub a">${d.ctaSub}</div>`);
+ add(`<div class="cta a">${d.cta}</div><div class="sub a">${d.ctaSub||'Tell me in the comments'}</div>`);
+ add(`<div class="hook a" style="width:920px;text-align:center">Follow for <em>more</em></div>`);
  return at};
 window.seek=t=>{
- const cur=scenes.filter(x=>x.s<=t).pop();drawBG(cv.getContext('2d'),D.category.toLowerCase(),t,t-cur.s);
+ const cur=scenes.filter(x=>x.s<=t).pop();drawBG(cv.getContext('2d'),D.category.toLowerCase(),t,t-cur.s);if(cur===scenes[scenes.length-1])drawFollow(cv.getContext('2d'),t-cur.s,D.color);
  scenes.forEach((sc,si)=>{const lt=t-sc.s,last=si==scenes.length-1;
   const vis=lt>=0&&lt<sc.len;sc.e.style.display=vis?'flex':'none';if(!vis)return;
   const out=last?0:ease((lt-(sc.len-.35))/.35);
