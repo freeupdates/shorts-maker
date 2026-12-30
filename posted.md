@@ -6,3 +6,4 @@
 - 2026-12-30 launch batch (not a daily slot) anime: Mashle S3, Shangri-La Frontier S3, Sakamoto Days S2 dates
 - 2026-12-30 youtube sports (launch batch): Celtics 12 straight, Curry knee, Pelicans losing streak
 - 2026-12-30 sports (7am): LeBron fastest triple-double at 42, Cooper Flagg 39-point triple-double, Wembanyama return and Spurs 6 straight
+- 2026-12-30 gaming (11am): ER doctors letter on GTA 6 hospital violence, VRChat Steam record, 6 games leaving PS Plus Jan 19
