@@ -9,3 +9,5 @@
 - 2026-12-30 gaming (11am): ER doctors letter on GTA 6 hospital violence, VRChat Steam record, 6 games leaving PS Plus Jan 19
 - 2026-12-30 music (12pm): Baekhyun, Chen and Xiumin leaving EXO, Mariah Carey 26th week at No. 1, Wham! third UK Christmas No. 1
 - 2026-12-30 anime (3pm): Black Clover final season, Sekiro No Defeat Jan 6, Jujutsu Kaisen S4 October 2027
+- 2026-12-31 sports (7am): Utah 14-0 Fiesta Bowl win over Miami, Liverpool 5-2 comeback at Villa, Warriors beat Rockets by one
+- 2026-12-31 youtube sports: same stories, https://www.youtube.com/watch?v=U5ekgBU6E98
