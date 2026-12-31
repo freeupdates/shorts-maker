@@ -11,3 +11,4 @@
 - 2026-12-30 anime (3pm): Black Clover final season, Sekiro No Defeat Jan 6, Jujutsu Kaisen S4 October 2027
 - 2026-12-31 sports (7am): Utah 14-0 Fiesta Bowl win over Miami, Liverpool 5-2 comeback at Villa, Warriors beat Rockets by one
 - 2026-12-31 youtube sports: same stories, https://www.youtube.com/watch?v=U5ekgBU6E98
+- 2026-12-31 gaming (11am): GTA 6 65 million sales estimate, PS Plus January games, Street Fighter 40th anniversary and Tifa Jan 26
