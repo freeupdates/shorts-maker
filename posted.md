@@ -14,3 +14,5 @@
 - 2026-12-31 gaming (11am): GTA 6 65 million sales estimate, PS Plus January games, Street Fighter 40th anniversary and Tifa Jan 26
 - 2026-12-31 music (12pm): Lana Del Rey Dec 31 tease, New Year's Rockin' Eve lineup, BTS record year-end tour gross
 - 2026-12-31 anime (3pm): 2027 preview: THE ONE PIECE remake Feb 4, Kagurabachi April 3, Chainsaw Man Assassins Arc summer
+- 2027-01-01 sports (7am): Bengals beat Ravens in OT for AFC North, Donovan Mitchell 42, CFP quarterfinals preview
+- 2027-01-01 youtube sports: same stories, https://www.youtube.com/watch?v=0VaQoYeP7YA
