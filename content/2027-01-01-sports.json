@@ -1,0 +1,8 @@
+{"category":"Sports","date":"Jan 1","color":"#FFB02E","color2":"#FF3B3B",
+"hook":"The Bengals win it in <em>overtime</em>","sub":"3 sports stories for New Year's Day",
+"say":"The Bengals just won their division in overtime.",
+"items":[
+{"h":"Cincinnati takes the <em>AFC North</em>","d":"Bengals 37, Ravens 30. Joe Burrow threw for 410 yards and 4 touchdowns.","say":"They beat the Ravens thirty-seven to thirty on New Year's Eve. Joe Burrow threw four touchdowns, including the winner, and Jamar Chase caught three."},
+{"h":"Mitchell drops <em>42</em>","d":"Donovan Mitchell's season high led the Cavaliers past the Clippers, 135-123.","say":"Donovan Mitchell closed out the year with forty-two points. That's his season high, and the Cavs beat the Clippers."},
+{"h":"3 playoff games <em>today</em>","d":"Iowa vs Notre Dame at noon, BYU vs Georgia at 4, Texas vs Wake Forest at 8 (all ET).","say":"And there are three College Football Playoff games today. Iowa and Notre Dame at noon, B.Y.U. and Georgia at four, then Texas and Wake Forest at eight, all Eastern."}],
+"cta":"Who wins it <em>all?</em>","ctaSub":"Tell me in the comments"}
