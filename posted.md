@@ -17,3 +17,4 @@
 - 2027-01-01 sports (7am): Bengals beat Ravens in OT for AFC North, Donovan Mitchell 42, CFP quarterfinals preview
 - 2027-01-01 youtube sports: same stories, https://www.youtube.com/watch?v=0VaQoYeP7YA
 - 2027-01-01 gaming (11am): January releases: Forza Horizon 6 on PS5, Metroid Ravenous and its Direct, Until Dawn 2
+- 2027-01-01 music (12pm): Lana Del Rey two albums April 16, Lainey Wilson Golden West March 26, The Who working on a new album
