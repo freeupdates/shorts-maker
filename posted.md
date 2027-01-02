@@ -19,3 +19,5 @@
 - 2027-01-01 gaming (11am): January releases: Forza Horizon 6 on PS5, Metroid Ravenous and its Direct, Until Dawn 2
 - 2027-01-01 music (12pm): Lana Del Rey two albums April 16, Lainey Wilson Golden West March 26, The Who working on a new album
 - 2027-01-01 anime (3pm): One-Punch Man S3 Part 2 Jan 9, The Guy She Was Interested In (Nirvana opening) Jan 8, Makoto Shinkai film Window between us
+- 2027-01-02 sports (7am): Rose Bowl postponed to Jan 2, Georgia and Notre Dame win quarterfinals, LeBron oldest triple-double again
+- 2027-01-02 youtube sports: same stories, https://www.youtube.com/watch?v=wo_6io4nnpM
