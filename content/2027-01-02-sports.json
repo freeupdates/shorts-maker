@@ -1,6 +1,6 @@
 {"category":"Sports","date":"Jan 2","color":"#FFB02E","color2":"#FF3B3B",
 "hook":"The Rose Bowl got <em>postponed</em>","sub":"3 sports stories to know today",
-"say":"The Rose Bowl got postponed, for the first time ever.",
+"say":"The Rose Bowl got postponed.",
 "items":[
 {"h":"New time: <em>today, 4pm ET</em>","d":"Heavy rain and flooding moved Texas vs Wake Forest to Saturday, now on ABC.","say":"Heavy rain and flooding hit Southern California on Friday. So Texas and Wake Forest now play today, at four P.M. Eastern on A.B.C."},
 {"h":"Georgia and Notre Dame <em>roll on</em>","d":"Georgia beat BYU 31-15. Notre Dame beat Iowa 34-21 and plays Utah in the semifinals.","say":"Georgia beat B.Y.U., and Notre Dame beat Iowa. Notre Dame gets unbeaten Utah next. Georgia gets today's winner."},
