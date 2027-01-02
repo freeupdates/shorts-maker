@@ -22,3 +22,4 @@
 - 2027-01-02 sports (7am): Rose Bowl postponed to Jan 2, Georgia and Notre Dame win quarterfinals, LeBron oldest triple-double again
 - 2027-01-02 youtube sports: same stories, https://www.youtube.com/watch?v=wo_6io4nnpM
 - 2027-01-02 gaming (11am): Skyblivion out March 20, Sauron boss in Fortnite, Xbox CEO says discovery is breaking from AI games
+- 2027-01-02 music (12pm): Chappell Roan second album 80% written, Alicia Keys hosting Grammys Feb 7, Jamie Miller Babydoll first UK No. 1 of 2027
