@@ -21,3 +21,4 @@
 - 2027-01-01 anime (3pm): One-Punch Man S3 Part 2 Jan 9, The Guy She Was Interested In (Nirvana opening) Jan 8, Makoto Shinkai film Window between us
 - 2027-01-02 sports (7am): Rose Bowl postponed to Jan 2, Georgia and Notre Dame win quarterfinals, LeBron oldest triple-double again
 - 2027-01-02 youtube sports: same stories, https://www.youtube.com/watch?v=wo_6io4nnpM
+- 2027-01-02 gaming (11am): Skyblivion out March 20, Sauron boss in Fortnite, Xbox CEO says discovery is breaking from AI games
